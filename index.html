@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime & Even number checker</title>
+    <link rel="stylesheet" href="prime.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>Prime & Even number checker</h1>
+    </div>
+    <div class="maincontainer">
+        <div class="primeBox">
+            <h1>Prime Number</h1>
+            <div class="primeinpbox">
+                <label>Enter a number</label>
+                <div class="inpbtnchecker">
+                    <input type="number" id="primeNoCheck">
+                    <button onclick="primeCalculate()">Check</button>
+                </div>
+                <div id="prime" class="showAnswer"></div>
+            </div>
+            <h4 class="rangeChecker">Find Prime Number In a Range(Max 10 results)</h4>
+            <div class="listprimebox">
+                <div class="listprimeinp">
+                    <input id="primefirst" type="number" placeholder="Enter a first number">
+                    <input id="primesecond" type="number"placeholder="Enter a second number">
+                </div>
+                <button onclick="listPrime()">Find</button>
+                <div id="listprime" class="listshowAnswer"></div>
+
+            </div>
+        </div>
+        <div class="evenBox">
+            <h1>Even Number</h1>
+            <div class="eveninpbox">
+                <label>Enter a number</label>
+                <div class="eveninpcheck">
+                    <input id="evenNoCheck" type="number">
+                    <button onclick="evenCalculate()">Check</button>
+                </div>
+                <div id="even" class="evenshowAnswer"></div>
+            </div>
+            <h4 class="evenrandeChecker">Find Even Number In a Range(Max 10 results)</h4>
+            <div class="listevenbox">
+                <div class="listeveninp">
+                    <input id="evenfirst" type="number" placeholder="Enter a first number">
+                    <input id="evensecond"  type="number"placeholder="Enter a second number">
+                </div>
+                <button onclick="listeven()">Find</button>
+                <div id="listeven" class="listshowevenAnswer"></div>
+
+            </div>
+        </div>
+    </div>
+</body>
+<script src="prime.js"></script>
+
+</html>

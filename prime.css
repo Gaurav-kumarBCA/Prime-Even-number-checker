@@ -1,0 +1,356 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url("file_0000000098dc71f8b91f402d17e85b7d.png");
+    background-size: cover;
+}
+.header{
+    height: 200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.header h1{
+    color: white;
+    font-size: 60px;
+    margin-top: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.maincontainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    height: calc(100vh - 200px);
+    /* border: 2px solid blueviolet; */
+}
+.primeBox{
+    height: 400px;
+    width: 400px;
+    /* border: 2px solid red; */
+}
+.primeBox h1{
+    color: aliceblue;
+    margin-left: 100px;
+}
+.primeinpbox{
+    height: 110px;
+    width: 370px;
+    margin-left: 12px;
+    border: 2px solid black;
+    border-radius: 20px;
+    box-shadow: rgba(8, 0, 0, 0.959) 0px 54px 55px, rgb(8, 1, 1) 0px -12px 30px, rgb(8, 1, 1) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.primeinpbox label{
+    color: white;
+    font-size: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 20px ;
+}
+.inpbtnchecker{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    height: 40px;
+    
+}
+.inpbtnchecker input{
+  margin-left: 20px;
+  height: 27px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: solid black;
+  border-radius: 3px;
+  outline: none;
+  border: none;
+
+}
+.inpbtnchecker button{
+    cursor: pointer;
+    margin-right: 50px;
+    height: 27px;
+    width: 100px;
+    color: white;
+    font-size: 18px;
+    background-color: rgb(11, 11, 248);
+    border: 2px solid black;
+    color: white;   
+}
+.showAnswer{
+    height: 29px;
+    width: 220px;
+    margin-left: 20px;
+    border-radius: 2px;
+    color: rgb(241, 238, 238);
+    font-size: 20px;
+    border: 2px solid black;
+    box-shadow: rgba(8, 0, 0, 0.959) 0px 54px 55px, rgb(8, 1, 1) 0px -12px 30px, rgb(8, 1, 1) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+
+}
+.rangeChecker{
+    color: white;
+    margin-top: 23px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-left:10px ;
+}
+.listprimebox{
+    height: 160px;
+    width: 370px;
+    border: 2px solid red;
+    margin-top: 12px;
+    margin-left: 12px;
+    border: 2px solid black;
+    border-radius: 20px;
+    box-shadow: rgba(8, 0, 0, 0.959) 0px 54px 55px, rgb(8, 1, 1) 0px -12px 30px, rgb(8, 1, 1) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.listprimeinp{
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.listprimeinp input{
+    height: 27px;
+    border-radius: 3px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: solid black;
+    outline: none;
+    border: none;
+}
+.listprimebox button{
+    margin-left: 130px;
+    cursor: pointer;
+    height: 27px;
+    width: 100px;
+    color: white;
+    font-size: 18px;
+    background-color: rgb(11, 11, 248);
+    border: 2px solid black;
+    color: white;   
+}
+.listshowAnswer{
+    height: 50px;
+    width: 334px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 2px;
+    color: rgb(241, 238, 238);
+    font-size: 20px;
+    border: 2px solid black;
+    box-shadow: rgba(8, 0, 0, 0.959) 0px 54px 55px, rgb(8, 1, 1) 0px -12px 30px, rgb(8, 1, 1) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.evenBox{
+    height: 400px;
+    width: 400px;
+    /* border: 2px solid red; */
+
+}
+.evenBox h1{
+    color: aliceblue;
+    margin-left: 100px;
+}
+.eveninpbox{
+    height: 110px;
+    width: 370px;
+    margin-left: 12px;
+    border: 2px solid black;
+    border-radius: 20px;
+    box-shadow: rgba(8, 0, 0, 0.959) 0px 54px 55px, rgb(8, 1, 1) 0px -12px 30px, rgb(8, 1, 1) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.eveninpbox label{
+    color: white;
+    font-size: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 20px ;
+}
+.eveninpcheck{
+ display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    height: 40px;
+}
+.eveninpcheck input{
+ margin-left: 20px;
+  height: 27px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: solid black;
+  border-radius: 3px;
+  outline: none;
+  border: none;
+}
+.eveninpcheck button{
+ cursor: pointer;
+    margin-right: 50px;
+    height: 27px;
+    width: 100px;
+    color: white;
+    font-size: 18px;
+    background-color: rgb(11, 11, 248);
+    border: 2px solid black;
+    color: white;   
+}
+.evenshowAnswer{
+     height: 29px;
+    width: 220px;
+    margin-left: 20px;
+    border-radius: 2px;
+    color: rgb(241, 238, 238);
+    font-size: 20px;
+    border: 2px solid black;
+    box-shadow: rgba(8, 0, 0, 0.959) 0px 54px 55px, rgb(8, 1, 1) 0px -12px 30px, rgb(8, 1, 1) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.evenrandeChecker{
+     color: white;
+    margin-top: 23px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-left:10px ;
+}
+.listevenbox{
+     height: 160px;
+    width: 370px;
+    border: 2px solid red;
+    margin-top: 12px;
+    margin-left: 12px;
+    border: 2px solid black;
+    border-radius: 20px;
+    box-shadow: rgba(8, 0, 0, 0.959) 0px 54px 55px, rgb(8, 1, 1) 0px -12px 30px, rgb(8, 1, 1) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.listeveninp{
+     height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.listeveninp input{
+     height: 27px;
+    border-radius: 3px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: solid black;
+    outline: none;
+    border: none;
+}
+.listevenbox button{
+     margin-left: 130px;
+    cursor: pointer;
+    height: 27px;
+    width: 100px;
+    color: white;
+    font-size: 18px;
+    background-color: rgb(11, 11, 248);
+    border: 2px solid black;
+    color: white;   
+}
+.listshowevenAnswer{
+    height: 50px;
+    width: 334px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 2px;
+    color: rgb(241, 238, 238);
+    font-size: 20px;
+    border: 2px solid black;
+    box-shadow: rgba(8, 0, 0, 0.959) 0px 54px 55px, rgb(8, 1, 1) 0px -12px 30px, rgb(8, 1, 1) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+@media (max-width:480px){
+    .header{
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+    }
+    .header h1{
+        font-size: 25px;
+        margin-left: 15px;
+        text-decoration: 3px double underline black;
+    
+    }
+    .maincontainer{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .primeBox{
+        margin-left: 27px;
+    }
+    .primeBox h1{
+        font-size: 25px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .primeinpbox {
+        margin-top: 10px;
+        width: 340px;
+        height: 120px;
+    }
+    .inpbtnchecker{
+        gap: 16px;
+        margin-top: 10px;
+    }
+    .rangeChecker{
+        margin-left: 10px;
+    }
+    .listprimebox{
+        width: 340px;
+    }
+    .listprimeinp{
+        flex-direction: column;
+        align-items: flex-start;
+        margin-left: 20px;
+    }
+    .listprimebox input{
+        margin-top: 10px;
+    }
+    .listprimebox button{
+        margin-left: 20px;
+        margin-top: 10px;
+    }
+    .listshowAnswer{
+        height: 35px;
+        width: 300px;
+        margin-left: 20px;
+        text-align: center;
+    }
+    .evenBox h1{
+        font-size: 25px;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-left: 114px;
+    }
+    .eveninpbox{
+        margin-top: 10px;
+        width: 340px;
+        height: 120px;
+        margin-left: 30px;
+    }
+    .eveninpcheck{
+        gap: 16px;
+        margin-top: 10px;
+    }
+    .evenrandeChecker{
+        margin-left: 24px;
+    }
+    .listevenbox{
+        width: 340px;
+        margin-left: 25px;
+    }
+    .listeveninp{
+         flex-direction: column;
+        align-items: flex-start;
+        margin-left: 20px;
+    }
+    .listeveninp input{
+        margin-top: 10px;
+    }
+    .listevenbox button{
+        margin-left: 20px;
+        margin-top: 10px;
+    }
+    .listshowevenAnswer{
+         height: 35px;
+        width: 300px;
+        margin-left: 20px;
+        text-align: center;
+    }
+}
